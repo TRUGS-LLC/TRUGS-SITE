@@ -1,8 +1,11 @@
 # trugs-site
 
-The public website for the TRUGS specification: three static pages, no script, build step or dependency.
+The public website for the TRUGS specification: static pages and an Atom feed, no script, build step or dependency.
 
 - `index.html` — specification, four types, released tooling and public repositories.
+- [news/](news/) — news from TRUGS LLC.
+- [First post](news/what-is-trugs/) — what TRUGS is and how to try its language tools and runner.
+- [Atom feed](news/feed.xml) — the news feed.
 - [onboard/](onboard/) — the onboarding kit’s install and check sequence.
 - [overview/](overview/) — a plain-language overview with four worked drawings.
 - [Overview PDF](overview/trugs-overview.pdf) — the overview for reading offline.
@@ -29,7 +32,7 @@ TRUGS-TRL and TRUGS-LAW are coming after this release. The payment-schedule exam
 
 ## Sources and facts
 
-Content pins: TRUGS `37bb78c7`; TRUGS-AGENT `1a17fb1f`; TRUGS-TOOLS `a0a4218f`; TRUGS-STORE `696d01fc`; TRUGS-WEB `aee2164e`; TRUGS-ACCOUNTING-CALCULATOR `b806f115`; TRUGS-VIEWER `c27e39fe`; TRUGS-RUNNER `f4cfe1e6`. Starting site: `d2de19cb29ccfecdaeceaf281053575961414493`.
+Content pins: TRUGS `37bb78c7`; TRUGS-AGENT `1a17fb1f`; TRUGS-TOOLS `a0a4218f`; TRUGS-STORE `696d01fc`; TRUGS-WEB `aee2164e`; TRUGS-ACCOUNTING-CALCULATOR `b806f115`; TRUGS-VIEWER `c27e39fe`; TRUGS-RUNNER `ea69abfd21411c2e0ee7e329256a02ff07ef99c5`. Starting site: `d2de19cb29ccfecdaeceaf281053575961414493`.
 The pages follow released tools, including the live [TRUGS-VIEWER](https://trugs-llc.github.io/TRUGS-VIEWER/). The pinned specification README’s describe version and viewer status predate those releases. Calculator behavior comes from [its README](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR/blob/b806f115/README.md); viewer behavior from [its README](https://github.com/TRUGS-LLC/TRUGS-VIEWER/blob/c27e39fe/README.md). Onboarding commands and expected outputs are copied from [the kit README](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/README.md).
 
 One row per numeric or package fact on the pages; numbered rule labels identify the rules in the structural-rule source. Example literals are sample instructions, not service promises. Future changes should re-check every row.
@@ -60,8 +63,8 @@ One row per numeric or package fact on the pages; numbered rule labels identify 
 | trugs-web 2.1.0 | [Source](https://pypi.org/project/trugs-web/2.1.0/) |
 | trugs-agent package | [Source](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/installer/pyproject.toml) |
 | trugs-agent 2.0.0 | [Source](https://pypi.org/project/trugs-agent/2.0.0/) |
-| trugs-runner package | [Source](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/f4cfe1e6/pyproject.toml) |
-| trugs-runner 0.1.0 | [Source](https://pypi.org/project/trugs-runner/0.1.0/) |
+| trugs-runner package | [Source](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/ea69abfd21411c2e0ee7e329256a02ff07ef99c5/pyproject.toml) |
+| trugs-runner 0.1.1 | [Source](https://pypi.org/project/trugs-runner/0.1.1/) |
 | Python 3.11 minimum for tools and describe | [Source](https://github.com/TRUGS-LLC/TRUGS-TOOLS/blob/a0a4218f/pyproject.toml) |
 | Onboarding install constraint >=2.4.0,<3 | [Source](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/README.md) |
 | Onboarding command success status 0 | [Source](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/README.md) |
@@ -77,6 +80,29 @@ One row per numeric or package fact on the pages; numbered rule labels identify 
 | Structural rule 8: Extension declaration | [Source](https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/TRUGS_PROTOCOL/SPEC_validation.md) |
 | Structural rule 9: Metric level format | [Source](https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/TRUGS_PROTOCOL/SPEC_validation.md) |
 | Published DOI 10.5281/zenodo.19379454 | [Source](https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/README.md) |
+| News and first-post date 2026-11-28 | Editorial date in [news](news/) and [post](news/what-is-trugs/) |
+| Feed updated 2026-11-28T00:00:00Z | Editorial timestamp in [feed](news/feed.xml) |
+| Post: three graph parts | [Specification README](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md) |
+| Post: four types | [Specification README](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md) |
+| Post: sixteen validation rules | [CORE](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/TRUGS_PROTOCOL/CORE.md) |
+| Post: nine structural rules | [CORE](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/TRUGS_PROTOCOL/CORE.md) |
+| Post: seven compositional rules, applied when the graph declares the current ruleset | [CORE](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/TRUGS_PROTOCOL/CORE.md) |
+| Post: TRL has 233 words | [Specification README](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md#trugs-language) |
+| Post: sample RETRY limit 3 | [Source sentence](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md#trugs-language) |
+| Post: sample WITHIN 60s | [Source sentence](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md#trugs-language) |
+| Post: sample compiles to 8 nodes | Source sentence above, reproduced with [trugs-tools 2.4.0](https://pypi.org/project/trugs-tools/2.4.0/) |
+| Post: sample compiles to 11 edges | Source sentence above, reproduced with [trugs-tools 2.4.0](https://pypi.org/project/trugs-tools/2.4.0/) |
+| Post: sample decompiles to the same four lines | Source sentence above, reproduced with [trugs-tools 2.4.0](https://pypi.org/project/trugs-tools/2.4.0/) |
+| Post: seven example graphs checked | [Examples](https://github.com/TRUGS-LLC/TRUGS/tree/898666f465cfe3a264c07f5acc19ec5abb78407f/EXAMPLES), reproduced with [trugs-tools 2.4.0](https://pypi.org/project/trugs-tools/2.4.0/) |
+| Post: example validation reports 0 errors | Same released-tools validation run as the examples row |
+| Post: example and repository-graph validation each exit 0 | [Specification commands](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md), reproduced with [trugs-tools 2.4.0](https://pypi.org/project/trugs-tools/2.4.0/) |
+| Post: Python 3.11 minimum for language tools and runner | [trugs-tools](https://pypi.org/project/trugs-tools/2.4.0/) and [trugs-runner](https://pypi.org/project/trugs-runner/0.1.1/) package metadata |
+| Post: install trugs-tools>=2.4.0,<3 | [trugs-tools 2.4.0](https://pypi.org/project/trugs-tools/2.4.0/) satisfies the constraint |
+| Post: trugs-web package describes web sources or local folders | [TRUGS-WEB README](https://github.com/TRUGS-LLC/TRUGS-WEB/blob/main/README.md) and [release](https://pypi.org/project/trugs-web/2.1.0/) |
+| Post: trugs-tools package compiles and decompiles TRL | [Specification README](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md#instruct) and [release](https://pypi.org/project/trugs-tools/2.4.0/) |
+| Post: trugs-runner 0.1.1 and its executable_trug help command | [Runner README](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/ea69abfd21411c2e0ee7e329256a02ff07ef99c5/README.md#install) and [release](https://pypi.org/project/trugs-runner/0.1.1/) |
+| Post: Apache License 2.0 | [Specification licence](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/LICENSE) |
+
 
 ## Deploy
 
