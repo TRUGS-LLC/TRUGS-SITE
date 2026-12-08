@@ -26,13 +26,9 @@ This page describes the standard, not any one implementation of it. TRUGS LLC st
 
 One owner holds both TRUGS LLC and Arek Starr LLC. Arek Starr LLC is the only company building TRUGS. TRUGS LLC’s open material needs no Arek Starr LLC product.
 
-## Coming work
-
-TRUGS-TRL and TRUGS-LAW are coming after this release. The payment-schedule example joining TRL and the calculator is coming after this release.
-
 ## Sources and facts
 
-Content pins: TRUGS `37bb78c7`; TRUGS-AGENT `1a17fb1f`; TRUGS-TOOLS `a0a4218f`; TRUGS-STORE `696d01fc`; TRUGS-WEB `aee2164e`; TRUGS-ACCOUNTING-CALCULATOR `b806f115`; TRUGS-VIEWER `c27e39fe`; TRUGS-RUNNER `ea69abfd21411c2e0ee7e329256a02ff07ef99c5`. Starting site: `d2de19cb29ccfecdaeceaf281053575961414493`.
+Content pins: TRUGS `37bb78c7`; TRUGS-AGENT `1a17fb1f`; TRUGS-TOOLS `a0a4218f`; TRUGS-STORE `696d01fc`; TRUGS-WEB `aee2164e`; TRUGS-ACCOUNTING-CALCULATOR `b806f115`; TRUGS-VIEWER `c27e39fe`; TRUGS-RUNNER `2732640418e2989bcf20fc45388590a80155040e`. Starting site: `d2de19cb29ccfecdaeceaf281053575961414493`.
 The pages follow released tools, including the live [TRUGS-VIEWER](https://trugs-llc.github.io/TRUGS-VIEWER/). The pinned specification README’s describe version and viewer status predate those releases. Calculator behavior comes from [its README](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR/blob/b806f115/README.md); viewer behavior from [its README](https://github.com/TRUGS-LLC/TRUGS-VIEWER/blob/c27e39fe/README.md). Onboarding commands and expected outputs are copied from [the kit README](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/README.md).
 
 One row per numeric or package fact on the pages; numbered rule labels identify the rules in the structural-rule source. Example literals are sample instructions, not service promises. Future changes should re-check every row.
@@ -63,8 +59,8 @@ One row per numeric or package fact on the pages; numbered rule labels identify 
 | trugs-web 2.1.0 | [Source](https://pypi.org/project/trugs-web/2.1.0/) |
 | trugs-agent package | [Source](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/installer/pyproject.toml) |
 | trugs-agent 2.0.0 | [Source](https://pypi.org/project/trugs-agent/2.0.0/) |
-| trugs-runner package | [Source](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/ea69abfd21411c2e0ee7e329256a02ff07ef99c5/pyproject.toml) |
-| trugs-runner 0.1.1 | [Source](https://pypi.org/project/trugs-runner/0.1.1/) |
+| trugs-runner package | [Source](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/2732640418e2989bcf20fc45388590a80155040e/pyproject.toml) |
+| trugs-runner 0.1.2 | [Source](https://pypi.org/project/trugs-runner/0.1.2/) |
 | Python 3.11 minimum for tools and describe | [Source](https://github.com/TRUGS-LLC/TRUGS-TOOLS/blob/a0a4218f/pyproject.toml) |
 | Onboarding install constraint >=2.4.0,<3 | [Source](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/README.md) |
 | Onboarding command success status 0 | [Source](https://github.com/TRUGS-LLC/TRUGS-AGENT/blob/1a17fb1f/README.md) |
@@ -80,6 +76,8 @@ One row per numeric or package fact on the pages; numbered rule labels identify 
 | Structural rule 8: Extension declaration | [Source](https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/TRUGS_PROTOCOL/SPEC_validation.md) |
 | Structural rule 9: Metric level format | [Source](https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/TRUGS_PROTOCOL/SPEC_validation.md) |
 | Published DOI 10.5281/zenodo.19379454 | [Source](https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/README.md) |
+| Six parts in the overview | The six entries under [Which part should I use?](overview/index.html#parts) |
+| TRUGS-VIEWER in three dimensions | [Source](https://github.com/TRUGS-LLC/TRUGS-VIEWER/blob/c27e39fe/README.md) |
 | News and first-post date 2026-11-28 | Editorial date in [news](news/) and [post](news/what-is-trugs/) |
 | Feed updated 2026-11-28T00:00:00Z | Editorial timestamp in [feed](news/feed.xml) |
 | Post: three graph parts | [Specification README](https://github.com/TRUGS-LLC/TRUGS/blob/898666f465cfe3a264c07f5acc19ec5abb78407f/README.md) |
